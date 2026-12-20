@@ -155,7 +155,7 @@ def domain_yasini_bul(domain):
         pass
     return "?"
 
-def novum_tara(sorgu, discovered_within="3d"):
+def novum_tara(sorgu, discovered_within="7d"):
     try:
         from novum_search import Novum
         client = Novum()
@@ -178,7 +178,7 @@ def tara():
 
     for sorgu in sorgular:
         print(f"🔎 Sorgu: {sorgu}")
-        results = novum_tara(sorgu, discovered_within="3d")
+        results = novum_tara(sorgu, discovered_within="7d")
         print(f"✅ {len(results)} sonuç bulundu.")
 
         for r in results:
