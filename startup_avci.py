@@ -13,19 +13,20 @@ KUTU = chr(96) * 3
 GROQ_BEKLEME = 3
 OPENROUTER_BEKLEME = 5
 
-GROQ_MODELLER = ["openai/gpt-oss-120b"]
+# Groq geçici olarak kapatıldı
+GROQ_MODELLER = []
+
+# OpenRouter: sadece openrouter/free
 OPENROUTER_MODELLER = ["openrouter/free"]
 
-# Genel keşif sorguları
+# Genel keşif sorguları (3 adet)
 GENEL_SORGULAR = [
     "new SaaS tool",
     "new AI startup",
     "new micro SaaS",
-    "new indie hacker project",
-    "new B2B software",
 ]
 
-# Sürpriz / niş sorgular (rastgele seçilecek)
+# Sürpriz / niş sorgular (rastgele 1 adet seçilecek)
 NIS_SORGULAR = [
     "AI for pets",
     "tool for musicians",
@@ -52,7 +53,8 @@ def reddedilenleri_kaydet(satir):
         f.write(satir + "\n")
 
 def yapay_zekaya_sor(prompt):
-    if GROQ_KEY and "BURAYA" not in GROQ_KEY:
+    # 1) Groq (kapalı, atlanır)
+    if GROQ_KEY and "BURAYA" not in GROQ_KEY and GROQ_MODELLER:
         for model in GROQ_MODELLER:
             try:
                 r = requests.post(
@@ -78,6 +80,7 @@ def yapay_zekaya_sor(prompt):
             except Exception as e:
                 print(f"Groq ({model}) bağlantı hatası:", e)
 
+    # 2) OpenRouter
     if OPENROUTER_KEY and "BURAYA" not in OPENROUTER_KEY:
         print("DEBUG: OpenRouter deneniyor...")
         for model in OPENROUTER_MODELLER:
@@ -173,7 +176,7 @@ def domain_yasini_bul(domain):
         pass
     return "?"
 
-def novum_tara(sorgu, discovered_within="7d"):
+def novum_tara(sorgu, discovered_within="3d"):
     try:
         from novum_search import Novum
         client = Novum()
@@ -189,14 +192,14 @@ def tara():
     yeni_eklendi = False
     gonderilen_sayisi = 0
 
-    # Sorguları birleştir: genel + rastgele 2 niş
+    # Sorgular: 3 genel + rastgele 1 niş
     sorgular = list(GENEL_SORGULAR)
     if NIS_SORGULAR:
-        sorgular += random.sample(NIS_SORGULAR, min(2, len(NIS_SORGULAR)))
+        sorgular.append(random.choice(NIS_SORGULAR))
 
     for sorgu in sorgular:
         print(f"🔎 Sorgu: {sorgu}")
-        results = novum_tara(sorgu, discovered_within="7d")
+        results = novum_tara(sorgu, discovered_within="3d")
         print(f"✅ {len(results)} sonuç bulundu.")
 
         for r in results:
@@ -224,16 +227,11 @@ def tara():
             if "YES" in onay:
                 dil = site_dilini_bul(link)
                 yas = domain_yasini_bul(domain)
-                kategori = yapay_zekaya_sor(
-                    f"Classify this startup in one short category (e.g., SaaS, AI tool, Developer tool, Marketplace, Fintech, Healthtech, Travel, Other). "
-                    f"Reply ONLY the category.\nDomain: {domain}\nSummary: {ozet}"
-                ).strip()
 
                 print(f"🎯 STARTUP BULUNDU: {domain}")
                 if telegram_at(
                     f"🚀 *YENİ STARTUP* | `{domain}`\n\n"
                     f"📅 *Keşif:* {tarih_str}\n"
-                    f"🏷️ *Kategori:* {kategori}\n"
                     f"🌐 *Dil:* {dil}\n"
                     f"⏳ *Domain Yaşı:* {yas}\n\n"
                     f"📝 *Özet:* {ozet}\n\n"
