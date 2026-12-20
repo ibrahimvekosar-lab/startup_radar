@@ -13,31 +13,38 @@ KUTU = chr(96) * 3
 GROQ_BEKLEME = 3
 OPENROUTER_BEKLEME = 5
 
-# Groq geçici olarak kapatıldı
 GROQ_MODELLER = []
-
-# OpenRouter: sadece openrouter/free
 OPENROUTER_MODELLER = ["openrouter/free"]
 
-# Genel keşif sorguları (3 adet)
+# Genel keşif sorguları (her zaman taranır)
 GENEL_SORGULAR = [
     "new SaaS tool",
     "new AI startup",
     "new micro SaaS",
 ]
 
-# Sürpriz / niş sorgular (rastgele 1 adet seçilecek)
+# Trend / niş sorgu havuzu (her çalıştırmada rastgele 2 tanesi seçilir)
 NIS_SORGULAR = [
     "AI for pets",
     "tool for musicians",
     "developer tools",
-    "API for",
     "privacy-first analytics",
     "no-code tool",
     "AI agents",
+    "local AI",
+    "sleep tech",
     "travel planning AI",
     "app for teachers",
     "software for restaurants",
+    "AI for gaming",
+    "meme generator",
+    "AI for dating",
+    "pet tech",
+    "climate tech",
+    "fintech",
+    "healthtech",
+    "robotics",
+    "voice AI",
 ]
 
 def gorulenleri_yukle():
@@ -53,34 +60,6 @@ def reddedilenleri_kaydet(satir):
         f.write(satir + "\n")
 
 def yapay_zekaya_sor(prompt):
-    # 1) Groq (kapalı, atlanır)
-    if GROQ_KEY and "BURAYA" not in GROQ_KEY and GROQ_MODELLER:
-        for model in GROQ_MODELLER:
-            try:
-                r = requests.post(
-                    "https://api.groq.com/openai/v1/chat/completions",
-                    headers={"Authorization": f"Bearer {GROQ_KEY}", "Content-Type": "application/json"},
-                    json={
-                        "model": model,
-                        "messages": [{"role": "user", "content": prompt}],
-                        "temperature": 0.6,
-                        "max_tokens": 350
-                    },
-                    timeout=30
-                )
-                if r.status_code == 200:
-                    cevap = (r.json()["choices"][0]["message"].get("content") or "").strip()
-                    if cevap:
-                        return cevap
-                elif r.status_code == 429:
-                    print(f"⏳ Groq ({model}) Rate Limit. {GROQ_BEKLEME} sn bekleniyor...")
-                    time.sleep(GROQ_BEKLEME)
-                else:
-                    print(f"Groq ({model}) yanıt vermedi (Kod: {r.status_code}) - {r.text[:120]}")
-            except Exception as e:
-                print(f"Groq ({model}) bağlantı hatası:", e)
-
-    # 2) OpenRouter
     if OPENROUTER_KEY and "BURAYA" not in OPENROUTER_KEY:
         print("DEBUG: OpenRouter deneniyor...")
         for model in OPENROUTER_MODELLER:
@@ -192,10 +171,10 @@ def tara():
     yeni_eklendi = False
     gonderilen_sayisi = 0
 
-    # Sorgular: 3 genel + rastgele 1 niş
+    # Sorgular: 3 genel + rastgele 2 niş
     sorgular = list(GENEL_SORGULAR)
     if NIS_SORGULAR:
-        sorgular.append(random.choice(NIS_SORGULAR))
+        sorgular += random.sample(NIS_SORGULAR, min(2, len(NIS_SORGULAR)))
 
     for sorgu in sorgular:
         print(f"🔎 Sorgu: {sorgu}")
