@@ -4,3 +4,5 @@
 [NO] rent4scholars.com | https://rent4scholars.com | Summary: Bubble provides a no-code platform for building and hosting web applications.
 [NO] zerodevproject.com | https://zerodevproject.com | Summary: A project documenting how a large e-commerce app was built by a non-coder through conversations with AI.
 [NO] fistpaw.com | https://fistpaw.com | Summary: Hyperlocal marketplace helping pet owners in India find and book nearby pet care services, with pet records, vaccine reminders, and care guides.
+[NO] tendertwelve.com | https://tendertwelve.com | Summary: Bubble is a no-code platform for visually building and cloud-hosting web applications.
+[NO] shadowsecuritycrm.com | https://shadowsecuritycrm.com | Summary: A minimal page identifying Bubble, a cloud-hosted no-code web application development platform.
