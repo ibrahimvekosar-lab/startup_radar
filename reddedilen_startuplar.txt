@@ -9,3 +9,4 @@
 [NO] everylaunch.app | https://everylaunch.app | Summary: A platform aggregating new software launches across app stores, browser extensions, developer tools, plugins, and AI models, with paid alerts and team integrations.
 [NO] hamexagency.com | https://hamexagency.com | Summary: Hamex Agency is preparing Fidelat Academy, a digital app for learning Tigrigna.
 [NO] toptechsquare.com | https://toptechsquare.com | Summary: Top Tech Solutions offers monthly managed IT service plans and the Havlo app, with pricing tailored after a consultation.
+[NO] connectbyvoiceai.com | https://connectbyvoiceai.com | Summary: Bengaluru-based BPO and voice technology enterprise providing telecalling, customer support, outsourcing, and AI voice solutions.
