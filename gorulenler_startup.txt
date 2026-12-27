@@ -22,6 +22,7 @@ createch.tools
 crispmade.com
 digi-paw.co.uk
 english-up.app
+enjoyingsleeplabs.com
 etechfieldtools.com
 everylaunch.app
 fishvoice.app
@@ -41,7 +42,9 @@ hellostampy.com
 hmlstech.com
 iamailabs.ai
 imivodemo.com
+investmigo.com
 ipetportraits.com
+join-usai.com
 jstravel.app
 kooz.io
 labofone.app
@@ -52,8 +55,12 @@ lullbo.app
 markettiller.com
 micro-saas-solutions.com
 microstudio.uk
+mirrornorth.com
 mongidaoudi.com
 moreware.io
+mortex3d.com
+next-visit.dev
+nextailabs.ai
 nighttimeline.com
 nocodesitebuilder.com
 nottoad.com
@@ -78,10 +85,13 @@ saasrectory.com
 saazup.com
 sadhanapet.com
 shadowsecuritycrm.com
+shopaurel.co.uk
 singedpm.com
 sleepcareemr.com
 sleepdrawn.com
 sleepfyapp.com
+sleepi.app
+sleptthrough.com
 smbprotools.com
 softnhard.app
 somavyr.app
@@ -94,9 +104,11 @@ techtig.com
 tekhelsoft.com
 tendertwelve.com
 theartificiali.com
+thesnoozelabs.com
 theteachercabinet.com
 thought-studio.com
 tinyrest.ie
+toolbox-ai-brain.com
 toptechsquare.com
 traceartapp.com
 travel1.si
@@ -112,6 +124,7 @@ voisiapp.com
 vondrio.com
 vplus-ai.com
 warehausshop.com
+wearheath.com
 zellijlabs.com
 zerodevproject.com
 zunivoya.com
