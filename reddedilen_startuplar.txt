@@ -13,3 +13,6 @@
 [NO] nextailabs.ai | https://nextailabs.ai | Summary: NEXTAI is Chery Group’s AI technology hub, developing enterprise AI solutions for automotive, manufacturing, and smart city applications.
 [NO] mortex3d.com | https://mortex3d.com | Summary: Bubble provides a point-and-click platform for building and hosting web applications without code.
 [NO] mirrornorth.com | https://mirrornorth.com | Summary: Bubble provides a point-and-click platform for building and hosting web applications without code.
+[NO] decidesocially.com | https://decidesocially.com | Summary: A community-driven marketplace for discovering, comparing, and discussing SaaS products and business services.
+[NO] toolwithrooms.com | https://toolwithrooms.com | Summary: Toolroom showcases independent AI tools, practical workflows, and the studios behind them.
+[NO] saas-solutions.uk | https://saas-solutions.uk | Summary: An independent studio building and sharing focused micro SaaS apps that each solve a specific problem.
