@@ -16,3 +16,5 @@
 [NO] decidesocially.com | https://decidesocially.com | Summary: A community-driven marketplace for discovering, comparing, and discussing SaaS products and business services.
 [NO] toolwithrooms.com | https://toolwithrooms.com | Summary: Toolroom showcases independent AI tools, practical workflows, and the studios behind them.
 [NO] saas-solutions.uk | https://saas-solutions.uk | Summary: An independent studio building and sharing focused micro SaaS apps that each solve a specific problem.
+[NO] paulemile-saas.com | https://paulemile-saas.com | Summary: Consulting offer helping SaaS founders stabilize their product and grow recurring revenue.
+[NO] ten21labs.com | https://ten21labs.com | Summary: Houston technology studio building apps, games, custom software, calculation tools, and project controls dashboards.
