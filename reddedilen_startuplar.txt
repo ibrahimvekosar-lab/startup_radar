@@ -18,3 +18,6 @@
 [NO] saas-solutions.uk | https://saas-solutions.uk | Summary: An independent studio building and sharing focused micro SaaS apps that each solve a specific problem.
 [NO] paulemile-saas.com | https://paulemile-saas.com | Summary: Consulting offer helping SaaS founders stabilize their product and grow recurring revenue.
 [NO] ten21labs.com | https://ten21labs.com | Summary: Houston technology studio building apps, games, custom software, calculation tools, and project controls dashboards.
+[NO] apriori-ai.com | https://apriori-ai.com | Summary: Independent AI product studio building practical apps and assistants that turn everyday information into clear next steps.
+[NO] kwop.io | https://kwop.io | Summary: Kwop helps customers build and launch SaaS products with hosting, payment integration, and marketing support.
+[NO] mememakertooll.com | https://mememakertooll.com | Summary: A personal Windows tool for creating vertical meme videos from tweets and reaction clips, with optional uploads to the owner's YouTube channel.
