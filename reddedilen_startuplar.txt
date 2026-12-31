@@ -21,3 +21,5 @@
 [NO] apriori-ai.com | https://apriori-ai.com | Summary: Independent AI product studio building practical apps and assistants that turn everyday information into clear next steps.
 [NO] kwop.io | https://kwop.io | Summary: Kwop helps customers build and launch SaaS products with hosting, payment integration, and marketing support.
 [NO] mememakertooll.com | https://mememakertooll.com | Summary: A personal Windows tool for creating vertical meme videos from tweets and reaction clips, with optional uploads to the owner's YouTube channel.
+[NO] feihan.io | https://feihan.io | Summary: Personal professional site for Fei Han, a private credit and structured finance investor focused on asset-backed finance, with industry publications and speaking activities.
+[NO] aigigagents.com | https://aigigagents.com | Summary: A marketplace of free task-specific AI agents that users add through the RuXt app and use in chat.
