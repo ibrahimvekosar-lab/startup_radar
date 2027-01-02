@@ -23,3 +23,4 @@
 [NO] mememakertooll.com | https://mememakertooll.com | Summary: A personal Windows tool for creating vertical meme videos from tweets and reaction clips, with optional uploads to the owner's YouTube channel.
 [NO] feihan.io | https://feihan.io | Summary: Personal professional site for Fei Han, a private credit and structured finance investor focused on asset-backed finance, with industry publications and speaking activities.
 [NO] aigigagents.com | https://aigigagents.com | Summary: A marketplace of free task-specific AI agents that users add through the RuXt app and use in chat.
+[NO] starwalkai.com | https://starwalkai.com | Summary: Independent product studio building practical AI software and evidence-backed cross-border guides.
